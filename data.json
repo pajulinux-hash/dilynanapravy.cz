@@ -7705,33 +7705,6 @@
     },
     {
         "id": "857",
-        "name": "Kroužek pryžový stavoznaku 20×5",
-        "subtitle": "702-12-1304.1, 7021213041",
-        "category": "cepy-pouzdra",
-        "stock": "skladem",
-        "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_901970212900000-stavoznak-uplny-3.jpg",
-        "url": "https://obchod.fimas.cz/Krouzek-pryzovy-stavoznaku-20-5-d901.htm"
-    },
-    {
-        "id": "858",
-        "name": "Matice stavoznaku, 702-12-1301.1",
-        "subtitle": "702-12-1301.1, 7021213011",
-        "category": "srouby-kola",
-        "stock": "skladem",
-        "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_902970212900000-stavoznak-uplny-5.jpg",
-        "url": "https://obchod.fimas.cz/Matice-stavoznaku-702-12-1301-1-d902.htm"
-    },
-    {
-        "id": "859",
-        "name": "Pouzdro stavoznaku, 702-12-1303.1",
-        "subtitle": "702-12-1303.1, 7021213031",
-        "category": "cepy-pouzdra",
-        "stock": "skladem",
-        "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_897970212900000-stavoznak-uplny-2.jpg",
-        "url": "https://obchod.fimas.cz/Pouzdro-stavoznaku-702-12-1303-1-d897.htm"
-    },
-    {
-        "id": "860",
         "name": "Šroub s okem, zadní a horní uzávěr",
         "subtitle": "5Pe276542, 5 Pe 276 542",
         "category": "srouby-kola",
@@ -7740,7 +7713,7 @@
         "url": "https://obchod.fimas.cz/Sroub-s-okem-zadni-a-horni-uzaver-d958.htm"
     },
     {
-        "id": "861",
+        "id": "858",
         "name": "Pero 10×8×60",
         "subtitle": "700-17-0025.2, 7001700252",
         "category": "pero-listove",
@@ -7749,7 +7722,7 @@
         "url": "https://obchod.fimas.cz/Pero-10-8-60-d1294.htm"
     },
     {
-        "id": "862",
+        "id": "859",
         "name": "Příruba ucpávky zadního uzávěru",
         "subtitle": "4Pe247889/1, 4 Pe 247889/1",
         "category": "napravy-obecne",
@@ -7758,7 +7731,7 @@
         "url": "https://obchod.fimas.cz/Priruba-ucpavky-zadniho-uzaveru-d1119.htm"
     },
     {
-        "id": "863",
+        "id": "860",
         "name": "Pouzdro svařené ACF041",
         "subtitle": "705-21-9401.0, 7052194010",
         "category": "cepy-pouzdra",
@@ -7767,7 +7740,7 @@
         "url": "https://obchod.fimas.cz/Pouzdro-svarene-ACF041-d1123.htm"
     },
     {
-        "id": "864",
+        "id": "861",
         "name": "Pouzdro textit, otoč ramene ACF041",
         "subtitle": "705-21-1402.0, 7052114020",
         "category": "cepy-pouzdra",
@@ -7776,7 +7749,7 @@
         "url": "https://obchod.fimas.cz/Pouzdro-textit-otoc-ramene-ACF041-d946.htm"
     },
     {
-        "id": "865",
+        "id": "862",
         "name": "Tlačítko ručního ovládání rozvaděče, malé, nový typ, pro RSE 043",
         "subtitle": "nový typ pro plastové matice na nových typech rozvaděčů",
         "category": "srouby-kola",
@@ -7785,13 +7758,40 @@
         "url": "https://obchod.fimas.cz/Tlacitko-rucniho-ovladani-rozvadece-male-novy-typ-pro-RSE-043-d1957.htm"
     },
     {
-        "id": "866",
+        "id": "863",
+        "name": "Kroužek pryžový stavoznaku 20×5",
+        "subtitle": "702-12-1304.1, 7021213041",
+        "category": "cepy-pouzdra",
+        "stock": "skladem",
+        "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_901970212900000-stavoznak-uplny-3.jpg",
+        "url": "https://obchod.fimas.cz/Krouzek-pryzovy-stavoznaku-20-5-d901.htm"
+    },
+    {
+        "id": "864",
         "name": "Matice stavoznaku CAS11",
         "subtitle": "",
         "category": "srouby-kola",
         "stock": "skladem",
         "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_2608image_123650291--11.jpg",
         "url": "https://obchod.fimas.cz/Matice-stavoznaku-CAS11-d2608.htm"
+    },
+    {
+        "id": "865",
+        "name": "Matice stavoznaku, 702-12-1301.1",
+        "subtitle": "702-12-1301.1, 7021213011",
+        "category": "srouby-kola",
+        "stock": "skladem",
+        "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_902970212900000-stavoznak-uplny-5.jpg",
+        "url": "https://obchod.fimas.cz/Matice-stavoznaku-702-12-1301-1-d902.htm"
+    },
+    {
+        "id": "866",
+        "name": "Pouzdro stavoznaku, 702-12-1303.1",
+        "subtitle": "702-12-1303.1, 7021213031",
+        "category": "cepy-pouzdra",
+        "stock": "skladem",
+        "image": "https://obchod.fimas.cz/fotky7833/fotos/_vyr_897970212900000-stavoznak-uplny-2.jpg",
+        "url": "https://obchod.fimas.cz/Pouzdro-stavoznaku-702-12-1303-1-d897.htm"
     },
     {
         "id": "867",
