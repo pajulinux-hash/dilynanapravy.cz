@@ -372,8 +372,24 @@ def extract_fimas_code(text):
         return m.group(1).replace(' ', '')
     return ''
 
+# Znacky pouzivane na vseproagro.cz jako labely na produktovych kartach
+BRAND_LABELS = ['ADR', 'BPW', 'FIMAS', 'ZDT', 'FAD', 'Kežmarok', 'KEŽMAROK',
+                'Colaert', 'COLAERT', 'WABCO', 'KNORR', 'HALDEX']
+
+def clean_brand_prefix(name):
+    """Odstrani znackovy label slepeny k nazvu produktu.
+    Napr. 'ADRBrzdová čelist...' -> 'Brzdová čelist...'
+    """
+    for brand in BRAND_LABELS:
+        if name.startswith(brand) and len(name) > len(brand):
+            rest = name[len(brand):]
+            # Pokud dalsi znak neni mezera, znacka se slepila s nazvem
+            if rest[0] != ' ':
+                return rest
+    return name
+
 print("=" * 60)
-print("  ROBOT DILY NA NAPRAVY v6 (vseproagro.cz)")
+print("  ROBOT DILY NA NAPRAVY v7 (vseproagro.cz)")
 print("=" * 60)
 
 h = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
@@ -431,12 +447,28 @@ while queue:
                 if full_url in seen_on_page or full_url in products:
                     continue
 
-                name = a.get_text(strip=True)
-                if not name or len(name) < 3:
+                # Ziskej text jen z <a> tagu, ne z okoli
+                # Ale nejdriv zkus najit v <a> jen textovy obsah (bez img alt)
+                raw_name = ''
+                for child in a.children:
+                    if hasattr(child, 'name'):
+                        # Je to tag - preskoc img (alt text nechceme)
+                        if child.name != 'img':
+                            raw_name += child.get_text(strip=True)
+                    else:
+                        raw_name += str(child).strip()
+                raw_name = raw_name.strip()
+                if not raw_name:
+                    raw_name = a.get_text(strip=True)
+
+                if not raw_name or len(raw_name) < 3:
                     continue
-                # Preskoc obrazkove linky (nazev je jen alt text obrazku)
-                if name == 'Fotografii připravujeme':
+                # Preskoc obrazkove linky
+                if raw_name == 'Fotografii připravujeme':
                     continue
+
+                # Odstran slepeny brand prefix
+                name = clean_brand_prefix(raw_name)
 
                 seen_on_page.add(full_url)
 
